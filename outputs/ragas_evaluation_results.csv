@@ -1,0 +1,6 @@
+user_input,retrieved_contexts,response,reference,faithfulness,answer_relevancy,llm_context_precision_with_reference,context_recall
+How many annual leave days are provided?,['Employees receive 20 annual leave days per year.'],Employees receive 20 annual leave days.,Employees receive 20 annual leave days.,1.0,0.9126379734026508,0.9999999999,1.0
+How many sick leave days are provided?,['Employees receive 10 sick leave days per year.'],Employees receive 15 sick leave days.,Employees receive 10 sick leave days.,0.0,0.944911209724293,0.9999999999,1.0
+How many annual and sick leave days are provided?,['Employees receive 20 annual leave days.'],Employees receive 20 annual leave days.,Employees receive 20 annual leave days and 10 sick leave days.,1.0,0.8330657289032488,0.9999999999,0.0
+What is the probation period?,"['The company cafeteria opens at 9 AM.', 'The employee probation period is 6 months.']",The probation period is 6 months.,The probation period is 6 months.,1.0,0.9645359639266942,0.49999999995,1.0
+What is the work-from-home policy?,['Employees may work from home twice per week.'],Employees may work from home twice per week.,Employees may work from home twice per week.,1.0,0.7147272239732549,0.9999999999,1.0

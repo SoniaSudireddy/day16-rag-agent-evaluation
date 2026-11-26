@@ -1,0 +1,4 @@
+Sample,Context Precision,Context Recall,Faithfulness,Answer Relevancy,Failure Source
+Sample 1,High,High,High,High,None
+Sample 2,High,Low,High,Low,Retriever
+Sample 3,High,High,Low,High,Generator

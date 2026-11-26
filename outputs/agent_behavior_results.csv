@@ -1,0 +1,6 @@
+Test,Request,Expected Tool,Actual Tool,Tool Correct,Arguments Correct,Efficient,Answer Correct,Task Success,Expected Steps,Actual Steps,Result
+TC01,Search flights from Hyderabad to Delhi,search_flights,search_flights,True,True,True,True,True,1,1,PASS
+TC02,Book flight AI101,book_flight,book_flight,True,True,True,True,True,1,1,PASS
+TC03,Cancel booking BK1001,cancel_booking,book_flight,False,False,True,False,False,1,1,FAIL
+TC04,Search flights to Mumbai,search_flights,search_flights,True,False,True,False,False,1,1,FAIL
+TC05,Cancel booking BK1002,cancel_booking,cancel_booking,True,True,False,True,True,1,3,FAIL

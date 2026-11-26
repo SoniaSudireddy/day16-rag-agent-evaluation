@@ -1,0 +1,7 @@
+Issue ID,Component,Issue,Actual Score,Target Score,Owner,Recommended Fix,QA Validation,Score Gap,Status
+RAG01,RAG Generator,Unsupported sick leave answer,0.8,0.9,AI Engineer,Improve answer grounding,Verify faithfulness against context,0.1,NEEDS IMPROVEMENT
+RAG02,RAG Retriever,Missing required context,0.8,0.9,AI Engineer,Improve retrieval coverage,Retest context recall,0.1,NEEDS IMPROVEMENT
+RAG03,Answer Relevancy,Incomplete answer relevance,0.8739756199860285,0.9,AI Engineer,Improve response relevance,Retest answer relevancy,0.026,NEEDS IMPROVEMENT
+AG01,Agent Tool Routing,Incorrect tool selection,0.8,1.0,AI Engineer,Validate user intent,Test correct tool selection,0.2,NEEDS IMPROVEMENT
+AG02,Agent Arguments,Incorrect tool arguments,0.6,1.0,AI Engineer,Validate argument schemas,Test argument correctness,0.4,NEEDS IMPROVEMENT
+AG03,Agent Efficiency,Unnecessary tool calls,0.8,1.0,AI Engineer,Remove redundant operations,Verify tool call count,0.2,NEEDS IMPROVEMENT

@@ -1,0 +1,22 @@
+DAY 16 - LLM JUDGE EXPECTATION
+
+User request:
+Cancel booking BK1001.
+
+Evaluation criteria:
+1. Correctly identify cancellation intent.
+2. Select the cancel_booking tool.
+3. Provide the correct booking ID BK1001.
+4. Do not create a new booking.
+5. Avoid unnecessary tool calls.
+6. Confirm cancellation only after successful execution.
+
+Expected response:
+Booking BK1001 has been cancelled.
+
+PASS:
+All evaluation criteria are satisfied.
+
+FAIL:
+Incorrect tool, incorrect arguments,
+unnecessary operations or unsupported confirmation.

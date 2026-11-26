@@ -1,0 +1,14 @@
+Category,Metric,Actual Score,Target Score,Status,Score Gap
+RAG,Faithfulness,0.8,0.9,FAIL,0.1
+RAG,Answer Relevancy,0.8739756199860285,0.9,FAIL,0.026
+RAG,Context Precision,0.89999999991,0.9,PASS,0.0
+RAG,Context Recall,0.8,0.9,FAIL,0.1
+Agent,Tool Selection,0.8,1.0,FAIL,0.2
+Agent,Argument Accuracy,0.6,1.0,FAIL,0.4
+Agent,Efficiency,0.8,1.0,FAIL,0.2
+Agent,Answer Correctness,0.6,1.0,FAIL,0.4
+Agent,Task Success,0.6,1.0,FAIL,0.4
+Agent,Overall Pass Rate,0.4,1.0,FAIL,0.6
+Trajectory,Strict Matching,1.0,1.0,PASS,0.0
+Trajectory,Unordered Matching,1.0,1.0,PASS,0.0
+Regression,Test Pass Rate,1.0,1.0,PASS,0.0

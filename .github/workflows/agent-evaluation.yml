@@ -1,0 +1,37 @@
+name: Day 16 Agent Regression Evaluation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  agent-regression:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install pytest
+
+      - name: Create reports directory
+        run: mkdir -p reports
+
+      - name: Run regression tests
+        run: python -m pytest tests/test_agent_regression.py -v --junitxml=reports/agent_regression.xml
+
+      - name: Upload test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-regression-evidence
+          path: reports/agent_regression.xml

@@ -1,0 +1,82 @@
+[
+    {
+        "Test": "TR01",
+        "Request": "Search flights from Hyderabad to Delhi and book flight AI101.",
+        "Expected": [
+            {
+                "id": "call_1",
+                "type": "function",
+                "function": {
+                    "name": "search_flights",
+                    "arguments": "{\"source\": \"Hyderabad\", \"destination\": \"Delhi\", \"date\": \"2026-12-10\"}"
+                }
+            },
+            {
+                "id": "call_2",
+                "type": "function",
+                "function": {
+                    "name": "book_flight",
+                    "arguments": "{\"flight_id\": \"AI101\", \"passenger\": \"Test User\"}"
+                }
+            }
+        ],
+        "Actual": [
+            {
+                "id": "call_1",
+                "type": "function",
+                "function": {
+                    "name": "search_flights",
+                    "arguments": "{\"source\": \"Hyderabad\", \"destination\": \"Delhi\", \"date\": \"2026-12-10\"}"
+                }
+            },
+            {
+                "id": "call_2",
+                "type": "function",
+                "function": {
+                    "name": "book_flight",
+                    "arguments": "{\"flight_id\": \"AI101\", \"passenger\": \"Test User\"}"
+                }
+            }
+        ]
+    },
+    {
+        "Test": "TR02",
+        "Request": "Search flights from Hyderabad to Delhi and Mumbai.",
+        "Expected": [
+            {
+                "id": "call_1",
+                "type": "function",
+                "function": {
+                    "name": "search_flights",
+                    "arguments": "{\"source\": \"Hyderabad\", \"destination\": \"Delhi\", \"date\": \"2026-12-10\"}"
+                }
+            },
+            {
+                "id": "call_3",
+                "type": "function",
+                "function": {
+                    "name": "search_flights",
+                    "arguments": "{\"source\": \"Hyderabad\", \"destination\": \"Mumbai\", \"date\": \"2026-12-10\"}"
+                }
+            }
+        ],
+        "Actual": [
+            {
+                "id": "call_3",
+                "type": "function",
+                "function": {
+                    "name": "search_flights",
+                    "arguments": "{\"source\": \"Hyderabad\", \"destination\": \"Mumbai\", \"date\": \"2026-12-10\"}"
+                }
+            },
+            {
+                "id": "call_1",
+                "type": "function",
+                "function": {
+                    "name": "search_flights",
+                    "arguments": "{\"source\": \"Hyderabad\", \"destination\": \"Delhi\", \"date\": \"2026-12-10\"}"
+                }
+            }
+        ]
+    }
+]
